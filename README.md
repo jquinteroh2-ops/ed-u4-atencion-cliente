@@ -1,6 +1,17 @@
 # Sistema de Atención al Cliente — Árbol y Grafo (Caso 25)
 
-Actividad Unidad 4 — Protocolo colaborativo — Estructuras de Datos — Universidad de Cartagena.
+Unidad 4 — **Examen final de asignatura (grupal)** — Estructuras de Datos — Universidad de Cartagena.
+Docente: John Carlos Arrieta Arrieta · Grupo IX24453-750-A1.
+
+| Integrante | Código | GitHub |
+|---|---|---|
+| Jose Antonio Quintero Herrera | 7502510055 | [@jquinteroh2-ops](https://github.com/jquinteroh2-ops) |
+| Miguel Antonio Lara Vásquez | 7502510046 | [@mlarav1](https://github.com/mlarav1) |
+
+- Informe: [`docs/Informe-ED-U4-Examen-Final-Caso25.pdf`](docs/Informe-ED-U4-Examen-Final-Caso25.pdf)
+- Diagrama de clases: [`docs/diagrama-de-clases.png`](docs/diagrama-de-clases.png)
+
+![Diagrama de clases](docs/diagrama-de-clases.png)
 
 Aplicación de consola que organiza las solicitudes de un centro de atención al cliente en un
 **catálogo jerárquico** (árbol) y modela el **escalamiento o transferencia** de solicitudes entre
