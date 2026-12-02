@@ -7,6 +7,7 @@ Docente: John Carlos Arrieta Arrieta · Grupo IX24453-750-A1.
 |---|---|---|
 | Jose Antonio Quintero Herrera | 7502510055 | [@jquinteroh2-ops](https://github.com/jquinteroh2-ops) |
 
+- Video de sustentación: https://youtu.be/8uTxBfYlho8
 - Informe: [`docs/Informe-ED-U4-Examen-Final-Caso25.pdf`](docs/Informe-ED-U4-Examen-Final-Caso25.pdf)
 - Diagrama de clases: [`docs/diagrama-de-clases.png`](docs/diagrama-de-clases.png)
 
